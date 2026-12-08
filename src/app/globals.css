@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --accent: #ff4a2e;
+    --bg: #0c0c0c;
+    --surface: #121212;
+    --fg: #ededed;
+    --fg-soft: #c9c9c9;
+    --muted: #8a8a8a;
+    --line: #3a3a3a;
+    --hover: #ffd84a;
+    --ink: #2b2b2b;
+  }
+
+  html {
+    background: var(--bg);
+    color: var(--fg);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  /* One visible focus style everywhere; dark sections override the color below */
+  :focus-visible {
+    outline: 2px solid var(--hover);
+    outline-offset: 2px;
+  }
+
+  .on-light :focus-visible {
+    outline-color: var(--bg);
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--bg);
+  }
+}
+
+@layer components {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  /* Hex dump: the 16 byte layout only fits once the panel is wide enough,
+     which depends on the panel itself, not the viewport. */
+  .hex {
+    container-type: inline-size;
+  }
+
+  /* Font size follows the panel width (cqi) so a row never overflows:
+     a wide row is 77 characters, a narrow one 45, at 0.6em per glyph. */
+  .hex-wide {
+    display: none;
+    font-size: min(12px, 2.1cqi);
+  }
+
+  .hex-narrow {
+    font-size: min(12px, 3.6cqi);
+  }
+
+  @container (min-width: 35rem) {
+    .hex-wide {
+      display: block;
+    }
+
+    .hex-narrow {
+      display: none;
+    }
+  }
+}
