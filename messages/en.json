@@ -1,0 +1,139 @@
+{
+  "metadata": {
+    "title": "Yaiito, offensive tooling and Rust",
+    "description": "Third year Cybersecurity Bachelor student. Rust, Go, reverse engineering, crypto and pwn. Looking for a work-study position in Aix-Marseille.",
+    "ogLocale": "en_US"
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "mainNav": "Main navigation",
+    "langNav": "Language",
+    "masked": "Hidden information",
+    "newTab": "(opens in a new tab)"
+  },
+  "nav": {
+    "projects": "Projects",
+    "proofs": "Proof",
+    "skills": "Skills",
+    "backtrace": "Background",
+    "contact": "Contact",
+    "fr": "Version française",
+    "en": "English version"
+  },
+  "hero": {
+    "badge": "Looking for a work-study position, Aix-Marseille",
+    "title": "Yaiito",
+    "tagline": "I build my own tools, then I go looking for the holes in them.",
+    "intro": "Third year Cybersecurity Bachelor student. I mostly write Rust, some Go. In CTFs I do reverse engineering, crypto and pwn.",
+    "ctaProjects": "See the projects",
+    "ctaContact": "Contact"
+  },
+  "hex": {
+    "title": "Dump",
+    "file": "identity.bin"
+  },
+  "registers": {
+    "title": "Registers",
+    "hint": "[###] hidden data",
+    "name": "NAME",
+    "lang": "LANG",
+    "langValue": "Rust, Go",
+    "focus": "FOCUS",
+    "focusValue": "reverse, crypto, pwn, offensive tooling",
+    "school": "SCHOOL",
+    "zone": "ZONE"
+  },
+  "proofs": {
+    "title": "Proof",
+    "items": {
+      "fuzzing": "fuzzing executions on BlackHole. Outcome: one use-after-free found and fixed in my own code, and one panic found in a dependency.",
+      "contributions": "GitHub contributions from March to August 2026, all solo.",
+      "rust": "projects in Rust, from crypto to networking, plus a shell written from scratch.",
+      "ppo": "PPO training timesteps on Ashby, my reinforcement learning project in Rust and Python. The negative results are written up too."
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "meta": ".text, 6 symbols",
+    "repo": "GitHub repository",
+    "items": {
+      "disquisitio": {
+        "desc": "; Rust CLI that audits crypto with lattice reduction (LLL). Targets: ECDSA with biased nonces, RSA with a shared modulus. I implement the algorithm myself so I actually understand it. In progress.",
+        "tags": "rust, crypto"
+      },
+      "blackhole": {
+        "desc": "; Rust suite to cut down your traceability: kill switch (nftables, WFP), Tor, leak-free DNS, fingerprinting audit. CI on Linux and Windows. No external audit yet.",
+        "tags": "rust, network"
+      },
+      "recon_rs": {
+        "desc": "; Attack surface recon: subdomains by permutation, async DNS, HTTP probing, a PostgreSQL store to diff scans. Built for bug bounty, strictly inside the authorized scope.",
+        "tags": "rust, bug bounty"
+      },
+      "orbis": {
+        "desc": "; Unix shell written from scratch in Rust: hand-made parser and AST, pipelines, POSIX job control, around forty utilities. I added security commands on top (hexview, strx, hashx, finfo).",
+        "tags": "rust, systems"
+      },
+      "ashby": {
+        "desc": "; Reinforcement learning in Rust and Python (PyO3 bridge), from Q-Learning to PPO. 5 environments written in Rust, transfer experiments written up with the negative results, Rocket League through RLGym. Over 400M timesteps.",
+        "tags": "rust, python, ai"
+      },
+      "bastion": {
+        "desc": "; Discord bot in Go with a dashboard and a landing site in Next.js. Runs on my Proxmox homelab, used by 2 outside servers.",
+        "tags": "go, web"
+      }
+    }
+  },
+  "demo": {
+    "kicker": "Console / WASM",
+    "title": "Try it here.",
+    "body": "Log analyzer and IOC extractor written in Rust, compiled to WASM. It runs in your browser, nothing is sent to a server.",
+    "tools": "Tool",
+    "inputLabel": "Input to analyze",
+    "analyze": "Analyze",
+    "loading": "Loading the WASM module...",
+    "loadError": "The WASM module could not be loaded.",
+    "noInput": "Paste something to analyze.",
+    "errorPrefix": "Error:",
+    "result": "Result"
+  },
+  "skills": {
+    "title": "Skills",
+    "meta": "Loaded modules",
+    "groups": {
+      "write": "What I write",
+      "ctf": "In CTFs and in class",
+      "infra": "Infra"
+    },
+    "items": {
+      "cppBasics": "C and C++ (basics)"
+    },
+    "ctf": "CTF"
+  },
+  "backtrace": {
+    "kicker": "Call stack",
+    "title": "My path.",
+    "body": "Vocational diploma in business administration, a two-year degree in accounting, then cybersecurity. I switched tracks on purpose. I learned low-level work by building my own tools.",
+    "panel": "Backtrace",
+    "items": {
+      "school": ", Cybersecurity Bachelor (year 3)",
+      "cybershield": "Cybershield, startup: network and system security audits, monitoring, phishing campaigns (2025 to 2026)",
+      "reverse": "Reverse engineering internship: Ghidra, YARA, malware analysis",
+      "bts": "Two-year degree in Accounting and Management (BTS)",
+      "bac": "Vocational diploma in Business Administration (Bac pro)"
+    }
+  },
+  "contact": {
+    "kicker": "Breakpoint",
+    "titleLine1": "Let's talk",
+    "titleLine2": "work-study.",
+    "body": "I'm looking for a work-study position in offensive security or security tool development, in the Aix-Marseille area. I'm ready to move to Paris for the right opportunity. I'd be glad to walk you through my projects in an interview.",
+    "copy": "Copy my email",
+    "copied": "Copied",
+    "unavailable": "Email unavailable",
+    "manual": "Copy it manually:"
+  },
+  "footer": {
+    "copy": "© 2026 Yaiito",
+    "ret": "yaiito.fr / ret"
+  }
+}
